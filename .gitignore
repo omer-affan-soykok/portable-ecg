@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+firmware/**/config.h
+
+# Downloaded datasets, generated artifacts, and local tools
+data/
+results/
+.pytest_cache/
+.mypy_cache/
+.vscode/

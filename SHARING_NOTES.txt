@@ -1,0 +1,11 @@
+Portable ECG — ChatGPT source review package
+
+Includes project Python source, tests, dependency requirements, configuration,
+documentation, firmware, and hardware files.
+
+Excluded: .venv, Python caches, Git metadata, .env files, downloaded ECG data
+(data/), and generated results/models (results/).
+
+This package is intended for code review and sharing. Workflows that require
+datasets or trained models must recreate or obtain those artifacts separately.
+See README.md and requirements.txt for setup. No source files were modified.

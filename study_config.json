@@ -1,0 +1,34 @@
+{
+  "database": "mitdb",
+  "version": "1.0.0",
+  "channel": "MLII",
+  "train_records": [
+    "100",
+    "101",
+    "103",
+    "106",
+    "200",
+    "118",
+    "209",
+    "222",
+    "232"
+  ],
+  "validation_records": [
+    "105",
+    "108"
+  ],
+  "reserved_test_records": [
+    "208",
+    "223"
+  ],
+  "shared_subject_record_groups": [
+    [
+      "201",
+      "202"
+    ]
+  ],
+  "subject_source": "https://physionet.org/content/mitdb/1.0.0/",
+  "window_before_seconds": 0.2,
+  "window_after_seconds": 0.4,
+  "notes": "Expanded custom educational training subset; not a published benchmark split. Preparation preserves raw symbols. Validation 105/108 and reserved test 208/223 remain fixed. Classifier experiments are separate."
+}
